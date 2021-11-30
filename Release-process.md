@@ -2,7 +2,8 @@ Instructions assume a correctly configured development environment.
 
 # Preparation
 
-1. Update the version in the `package.json` file.
+1. Update the version in the `package.json` file
+   1. Be sure to run `npm install` and commit the updated `package-lock.json` file as well!
 1. Update `CHANGELOG.md` (review the commit history).
 1. Push all commits on `main` and check all builds pass.
 
