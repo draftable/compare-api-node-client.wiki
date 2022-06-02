@@ -13,6 +13,8 @@ Instructions assume a correctly configured development environment.
 1. Login to npm: `npm login --scope=@draftable`
 1. Upload the new release: `npm publish`
 
+Consult the [internal documentation](https://draftable.atlassian.net/wiki/spaces/Products/pages/1068498945/Client+Libraries) (Draftable employees only) for credentials suitable for publishing.
+
 # Post-release
 
 1. Add a new Git tag corresponding to the release.
